@@ -616,7 +616,7 @@ html[data-theme="light"] .portfolio-theme-toggle {
 
 .project-carousel-controls {
   display: grid;
-  grid-template-columns: repeat(4, 2.75rem) minmax(3rem, 1fr);
+  grid-template-columns: repeat(5, 2.75rem) minmax(3rem, 1fr);
   align-items: center;
   gap: 0.45rem;
   margin-top: 1rem;
@@ -2099,7 +2099,7 @@ body.home-page [data-animate] {
   }
 
   .project-carousel-controls {
-    grid-template-columns: repeat(4, 2.2rem) minmax(1.5rem, 1fr);
+    grid-template-columns: repeat(5, 2.2rem) minmax(1.5rem, 1fr);
   }
 
   .project-carousel-controls button {
@@ -2199,7 +2199,7 @@ body > main > header { border-radius: 1rem; }
   transition: background 180ms ease, transform 180ms ease;
 }
 .project-carousel-link:hover, .project-carousel-link:focus-visible { background: #333; color: #fff; transform: translateY(-2px); }
-.project-carousel-controls { grid-template-columns: repeat(4, 2.75rem) minmax(1rem, 1fr); gap: 0.5rem; }
+.project-carousel-controls { grid-template-columns: repeat(5, 2.75rem) minmax(1rem, 1fr); gap: 0.5rem; }
 .project-carousel-controls button { width: 2.75rem; height: 2.75rem; border-color: transparent; border-radius: 0.65rem; font-weight: 500; font-size: 0.8rem; }
 .project-carousel-timing { background: var(--rule-light); }
 .swiss-profile-card { border: 1px solid var(--rule-light); border-radius: 1.25rem; padding: 1.5rem; background: rgba(255, 255, 255, 0.55); }
@@ -2317,7 +2317,7 @@ body.home-page article.scroll-reveal.is-visible { transform: none; }
   .project-carousel-content p { font-size: 0.9rem; }
   .project-carousel-heading { font-size: 1.2rem; }
   .project-carousel-meta { flex-wrap: wrap; gap: 0.5rem; }
-  .project-carousel-controls { grid-template-columns: repeat(4, 2.75rem) minmax(0, 1fr); gap: 0.35rem; }
+  .project-carousel-controls { grid-template-columns: repeat(5, 2.75rem) minmax(0, 1fr); gap: 0.35rem; }
   .swiss-profile-card { padding: 1.5rem; }
   .swiss-profile-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .services-header { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
@@ -2975,3 +2975,9 @@ html[data-theme="light"] .more-page .portfolio-nav a[aria-current="page"] {
     transform: none !important;
   }
 }
+
+.more-page .more-link-card:nth-child(5) {
+  background: linear-gradient(115deg, #6d28d9, #a855f7 60%, #d946ef);
+}
+
+.more-page .more-link-card:nth-child(5)::before { content: "K"; }
